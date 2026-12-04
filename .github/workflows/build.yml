@@ -23,7 +23,7 @@ jobs:
 
       - name: Generate Android platform
         run: |
-          flutter create --platforms=android --org com.mekhzan.app .
+          flutter create --platforms=android --project-name mekhzan --org com.mekhzan.app .
           rm -rf test
           sed -i 's/android:label="[^"]*"/android:label="مخزن"/' android/app/src/main/AndroidManifest.xml
 
